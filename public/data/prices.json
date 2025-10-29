@@ -1,0 +1,62 @@
+{
+  "base": {
+    "surface": { "min": 50, "max": 300, "pricePerM2": 1000 },
+    "chambres": { "2": 0, "3": 15000, "4": 30000, "5": 50000 },
+    "sdb": { "1": 0, "2": 15000, "3": 30000 }
+  },
+  "style": {
+    "moderne": { "price": 0, "label": "Moderne" },
+    "contemporain": { "price": 20000, "label": "Contemporain" },
+    "scandinave": { "price": 35000, "label": "Scandinave" }
+  },
+  "toit": {
+    "plat": { "price": 0, "label": "Toit plat", "options": ["terrasse", "vegetalise"] },
+    "penché": { "price": 15000, "label": "Toit penché", "options": [] }
+  },
+  "options": {
+    "terrasse": { "price": 25000, "label": "Terrasse rooftop" },
+    "vegetalise": { "price": 18000, "label": "Toit végétalisé" },
+    "garage": { "price": 30000, "label": "Garage intégré" },
+    "domotique": { "price": 20000, "label": "Domotique complète" },
+
+    "douche_italienne": { "price": 2000, "label": "Douche à l’italienne" },
+    "suite_parentale_standard": { "price": 12000, "label": "Suite parentale standard" },
+    "suite_parentale_luxe": { "price": 25000, "label": "Suite parentale luxe" },
+    "parquet_massif": { "price": 8000, "label": "Parquet massif" },
+    "velux": { "price": 1500, "label": "Velux" },
+    "panneaux_solaires": { "price": 12000, "label": "Panneaux solaires" },
+    "porte_motorisee": { "price": 2500, "label": "Porte motorisée" },
+    "prise_220v": { "price": 800, "label": "Prise 220V" },
+    "volets_electriques": { "price": 6000, "label": "Volets roulants électriques" },
+    "terrasse_bois": { "price": 8000, "label": "Terrasse bois 20m²" },
+    "terrasse_composite": { "price": 12000, "label": "Terrasse composite 20m²" },
+    "pergola": { "price": 5000, "label": "Pergola bioclimatique" },
+    "piscine": { "price": 35000, "label": "Piscine 4x8m" },
+    "jardin_paysage": { "price": 7000, "label": "Jardin paysagé" }
+  },
+  "isolation": {
+    "standard": { "price": 0, "label": "Standard (RT2012)" },
+    "passive": { "price": 40000, "label": "Maison passive" }
+  },
+
+  "terrain": {
+    "plat": { "price": 0, "label": "Plat" },
+    "pente": { "price": 8000, "label": "En pente" },
+    "vue_mer": { "price": 15000, "label": "Vue mer" }
+  },
+  "finition": {
+    "standard": { "price": 0, "label": "Standard" },
+    "premium": { "price": 15000, "label": "Premium" },
+    "luxe": { "price": 30000, "label": "Luxe" }
+  },
+  "re2020": {
+    "base": { "price": 0, "label": "Base" },
+    "renforcee": { "price": 8000, "label": "Renforcée" }
+  },
+  "chauffage": {
+    "pac": { "price": 9000, "label": "Pompe à chaleur" },
+    "gaz": { "price": 6000, "label": "Chaudière gaz" },
+    "poele": { "price": 4000, "label": "Poêle à granulés" },
+    "geothermie": { "price": 18000, "label": "Géothermie" }
+  }
+}
